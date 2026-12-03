@@ -18,7 +18,7 @@
     <a class="mark" href="#resumo" aria-label="Visão mestre, voltar ao topo">ECF <span>Live 07/12</span></a>
     <nav aria-label="Seções">
       <ul class="tabs" role="list">
-        <li><a href="#funil">Funil</a></li><li><a href="#dias">Dias</a></li><li><a href="#pagina">Página</a></li>
+        <li><a href="#real">Vendas reais</a></li><li><a href="#funil">Funil</a></li><li><a href="#dias">Dias</a></li><li><a href="#pagina">Página</a></li>
         <li><a href="#anuncios">Anúncios</a></li><li><a href="#ganchos">Ganchos</a></li><li><a href="#estaticos">Estáticos</a></li><li><a href="#conjuntos">Conjuntos</a></li><li><a href="#publico">Público</a></li>
         <li><a href="#plano">Plano</a></li>
       </ul>
@@ -30,16 +30,27 @@
 <section class="container head">
   <div class="head__t">
     <h1>A campanha da Live 07/12, do anúncio à compra</h1>
-    <p class="lead">Campanha de vendas na CONTA 002, de 26/11 a 3/12. Dados do pixel, atualizados em 3/12 às 09h20 (Brasília).</p>
+    <p class="lead">Campanha de vendas na CONTA 002, desde 26/11. Vendas pagas pela Hotmart, ao vivo; funil, anúncios e público pela Meta, em 3/12 às 09h20 (Brasília).</p>
   </div>
   <p class="verdict">O custo por compra quase dobrou contra o ciclo da live de 24/11. A página converte até um pouco melhor; o que piorou foi o preço do clique
   (R$ 4,36 contra R$ 2,92) e o fechamento do checkout (35% contra 41%).</p>
   <dl class="stats">
-    <div class="stat"><dt>Investido</dt><dd class="stat__v m">R$ 7.142</dd><dd class=stat__n>em 8 dias</dd></div>
-    <div class="stat"><dt>Ingressos vendidos</dt><dd class="stat__v m">62</dd><dd class=stat__n>R$ 2.579 em ingressos pelo pixel</dd></div>
-    <div class="stat"><dt>Custo por compra</dt><dd class="stat__v m">R$ 115</dd><dd class=stat__n><span class="cmp cmp--down">pior que 24/11 (R$ 63)</span></dd></div>
+    <div class="stat"><dt>Investido</dt><dd class="stat__v m"><span data-hm="gasto">R$ 7.339</span></dd><dd class=stat__n>desde 26/11</dd></div>
+    <div class="stat"><dt>Vendas pagas na Hotmart</dt><dd class="stat__v m"><span data-hm="pagas_meta">34</span></dd><dd class=stat__n>o pixel marcou <span data-hm="pixel">63</span></dd></div>
+    <div class="stat"><dt>Custo por venda real</dt><dd class="stat__v m"><span data-hm="cpa_real_h">R$ 216</span></dd><dd class=stat__n>pelo pixel, <span data-hm="cpa_pixel">R$ 116</span></dd></div>
     <div class="stat"><dt>Custo por clique</dt><dd class="stat__v m">R$ 4,36</dd><dd class=stat__n><span class="cmp cmp--down">pior que 24/11 (R$ 2,92)</span></dd></div>
   </dl>
+</section>
+
+<section class="container sec" id="real" aria-labelledby="h-real">
+  <div class="sec__h"><h2 id="h-real">Vendas reais na Hotmart</h2>
+  <p>Cada venda do Desafio conferida pelo código de origem do checkout (sck). Atualiza sozinho a cada 15 minutos; última leitura em <span data-hm="quando">03/12 às 11h41</span>.</p></div>
+  <p class="verdict verdict--wide">O pixel marcou <span data-hm="pixel">63</span> compras; a Hotmart tem <span data-hm="pagas_meta">34</span> pagas vindas da Meta e <span data-hm="nao_pagas">24</span> pedidos que não pagaram. A diferença vem da página de obrigado do site (anuncia-hoje-venda-hoje/obrigado). Ela dispara uma compra de R$&nbsp;47 no pixel a cada visita, sem código de evento, e a Hotmart já envia a mesma compra. Foram <span data-hm="obrigado">46</span> compras falsas desde 26/11; desligar o PIXEL_PURCHASE da página resolve.</p>
+  <div class="table-wrap"><table class="sets"><caption class="visually-hidden">Vendas pagas na Hotmart por anúncio desde 26/11</caption><thead><tr>
+    <th scope="col">Anúncio</th><th scope="col" class="r">Investido</th><th scope="col" class="r">Compras no pixel</th><th scope="col" class="r">Pagas na Hotmart</th>
+    <th scope="col" class="r">Não pagaram</th><th scope="col" class="r">Custo por venda real</th></tr></thead>
+    <tbody id="hm-rows"><tr><th scope="row">AD21 - VD01 ANUNCIA HOJE [07/12]</th><td class="r m">R$ 2.036</td><td class="r m">25</td><td class="r m">12</td><td class="r m">12</td><td class="r m">R$ 170</td></tr><tr><th scope="row">Estáticos do CJ02 (sck sem código de anúncio)</th><td class="r m">R$ 483</td><td class="r m">9</td><td class="r m">7</td><td class="r m">2</td><td class="r m">R$ 69</td></tr><tr><th scope="row">AD25 - VD01 ANUNCIA HOJE [07/12]</th><td class="r m">R$ 963</td><td class="r m">13</td><td class="r m">5</td><td class="r m">4</td><td class="r m">R$ 193</td></tr><tr><th scope="row">AD59 - VD34 NAO E O ALGORITMO [07/12]</th><td class="r m">R$ 207</td><td class="r m">2</td><td class="r m">2</td><td class="r m">0</td><td class="r m">R$ 104</td></tr><tr><th scope="row">AD60 - VD35 TROFEUS ML [07/12]</th><td class="r m">R$ 165</td><td class="r m">5</td><td class="r m">2</td><td class="r m">2</td><td class="r m">R$ 83</td></tr><tr><th scope="row">AD27 - IMG07 LOUSA EMERSON [07/12]</th><td class="r m">R$ 194</td><td class="r m">3</td><td class="r m">1</td><td class="r m">1</td><td class="r m">R$ 194</td></tr><tr><th scope="row">AD45 - VD20 RENDA EXTRA H [07/12]</th><td class="r m">R$ 168</td><td class="r m">2</td><td class="r m">1</td><td class="r m">0</td><td class="r m">R$ 168</td></tr><tr><th scope="row">AD54 - VD29 CADEIRAS CONVITE [07/12]</th><td class="r m">R$ 150</td><td class="r m">2</td><td class="r m">1</td><td class="r m">1</td><td class="r m">R$ 150</td></tr><tr><th scope="row">AD48 - VD23 PROCESSO E GESTAO [07/12]</th><td class="r m">R$ 66</td><td class="r m">0</td><td class="r m">1</td><td class="r m">0</td><td class="r m">R$ 66</td></tr><tr><th scope="row">CJ02 AD06 (sem gasto nesta janela)</th><td class="r m">R$ 0</td><td class="r m">0</td><td class="r m">1</td><td class="r m">0</td><td class="r m">sem gasto</td></tr><tr><th scope="row">CJ03 AD06 (sem gasto nesta janela)</th><td class="r m">R$ 0</td><td class="r m">0</td><td class="r m">1</td><td class="r m">0</td><td class="r m">sem gasto</td></tr><tr><th scope="row">Estáticos do CJ08 (sck sem código de anúncio)</th><td class="r m">R$ 249</td><td class="r m">0</td><td class="r m">0</td><td class="r m">1</td><td class="r m">sem venda</td></tr><tr><th scope="row">AD47 - VD22 REZANDO POR VENDA [07/12]</th><td class="r m">R$ 175</td><td class="r m">1</td><td class="r m">0</td><td class="r m">1</td><td class="r m">sem venda</td></tr><tr><th scope="row">AD28 - IMG09 POST EMERSON [07/12]</th><td class="r m">R$ 28</td><td class="r m">1</td><td class="r m">0</td><td class="r m">0</td><td class="r m">sem venda</td></tr><tr><th scope="row">Outros 39 anúncios, sem venda nem pedido</th><td class="r m">R$ 2.451</td><td class="r m">0</td><td class="r m">0</td><td class="r m">0</td><td class="r m">sem venda</td></tr></tbody></table></div>
+  <p class="note">Os estáticos aparecem somados por conjunto porque o link deles leva só o código do conjunto. Desde 4/11: <span data-hm="t_pagas">109</span> vendas pagas vindas da Meta, custo real de <span data-hm="t_cpa">R$ 142</span> contra <span data-hm="t_cpa_px">R$ 80</span> no pixel.</p>
 </section>
 
 <section class="container sec" id="funil" aria-labelledby="h-funil">
@@ -139,7 +150,7 @@
 </main>
 
 <footer class="container foot">
-  <p>Fonte: Meta Ads, campanha 120255108661110288, pixel 1647781639198432. Compras são as do pixel; vendas da consultoria na live entram depois.
+  <p>Fonte: Meta Ads, campanha 120255108661110288, pixel 1647781639198432. Vendas reais pela Hotmart (sck do checkout, sem dado pessoal), atualizadas a cada 15 minutos; nas outras seções, compras são as do pixel.
   O ciclo 24/11 soma as campanhas de 4/11 a 24/11.</p>
   <p>Dbout Mídia para ECF Consultoria.</p>
 </footer>
@@ -184,6 +195,37 @@
   });
   dlg.addEventListener('click', function (ev) { if (ev.target === dlg || ev.target.hasAttribute('data-close')) dlg.close(); });
   dlg.addEventListener('close', function () { f.removeAttribute('src'); f.hidden = true; });
+})();
+</script>
+<script>
+(function () {
+  var URL_HM = 'https://srv1809067.hstgr.cloud/ahvh-hotmart.json';
+  var f0 = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 0 });
+  var f2 = new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function brl(x) { return 'R$ ' + f0.format(x); }
+  function put(k, v) { document.querySelectorAll('[data-hm="' + k + '"]').forEach(function (el) { el.textContent = v; }); }
+  function esc(s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+  fetch(URL_HM, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
+    var t = j.ciclo.totais, tt = j.total.totais, g = j.generated_at;
+    put('quando', g.slice(8, 10) + '/' + g.slice(5, 7) + ' às ' + g.slice(11, 16).replace(':', 'h'));
+    put('pagas_meta', f0.format(t.pagas_meta)); put('pagas', f0.format(t.pagas)); put('pixel', f0.format(t.pixel));
+    if (t.inflacao_pixel) put('inflacao', f2.format(t.inflacao_pixel));
+    if (t.cpa_real) { put('cpa_real', brl(t.cpa_real)); put('cpa_real_h', brl(t.cpa_real)); }
+    if (t.cpa_pixel) put('cpa_pixel', brl(t.cpa_pixel));
+    put('nao_pagas', f0.format(t.nao_pagas)); put('gasto', brl(t.gasto));
+    put('obrigado', f0.format((j.pixel_purchase_por_site.eventos || {})['ecfconsultoria.com.br'] || 0));
+    put('t_pagas', f0.format(tt.pagas_meta)); if (tt.cpa_real) put('t_cpa', brl(tt.cpa_real)); if (tt.cpa_pixel) put('t_cpa_px', brl(tt.cpa_pixel));
+    var vis = j.ciclo.anuncios.filter(function (a) { return a.pagas || a.pixel || a.nao_pagas; });
+    var resto = j.ciclo.anuncios.filter(function (a) { return !(a.pagas || a.pixel || a.nao_pagas) && a.gasto >= 1; });
+    var rows = vis.map(function (a) {
+      var cpa = a.pagas ? (a.gasto >= 1 ? brl(a.cpa_real) : 'sem gasto') : 'sem venda';
+      return '<tr><th scope="row">' + esc(a.nome) + '</th><td class="r m">' + brl(a.gasto) + '</td><td class="r m">' + f0.format(a.pixel) +
+        '</td><td class="r m">' + f0.format(a.pagas) + '</td><td class="r m">' + f0.format(a.nao_pagas) + '</td><td class="r m">' + cpa + '</td></tr>';
+    }).join('');
+    if (resto.length) rows += '<tr><th scope="row">Outros ' + resto.length + ' anúncios, sem venda nem pedido</th><td class="r m">' +
+      brl(resto.reduce(function (s, a) { return s + a.gasto; }, 0)) + '</td><td class="r m">0</td><td class="r m">0</td><td class="r m">0</td><td class="r m">sem venda</td></tr>';
+    if (rows) document.getElementById('hm-rows').innerHTML = rows;
+  }).catch(function () {});
 })();
 </script>
 </body>
