@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03",
-  "ref_day": "2026-12-02",
+  "generated_at": "2026-12-04",
+  "ref_day": "2026-12-03",
   "baseline_days": [
-    "2026-11-29",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
   "criteria": {
     "min_pct": 30.0,
@@ -13,117 +13,183 @@
     "min_msg_ref": 5,
     "min_msg_base": 10
   },
-  "count": 10,
+  "count": 16,
   "alerts": [
     {
-      "gestor": "Igor Teixeira",
-      "clinica": "SARANDI R$",
-      "tag": "#405",
-      "cpl_ant": 6.45,
-      "cpl_atual": 9.52,
-      "var_abs": 3.07,
-      "var_pct": 47.6,
+      "gestor": "Milena",
+      "clinica": "CP BARREIRAS ORTO 1K",
+      "tag": "#301",
+      "cpl_ant": 4.68,
+      "cpl_atual": 8.39,
+      "var_abs": 3.71,
+      "var_pct": 79.2,
       "msgs_atual": 5,
-      "spend_atual": 47.59
+      "spend_atual": 41.94
+    },
+    {
+      "gestor": "Milena",
+      "clinica": "CP ARARIPINA ,",
+      "tag": "#385",
+      "cpl_ant": 1.82,
+      "cpl_atual": 5.49,
+      "var_abs": 3.67,
+      "var_pct": 201.8,
+      "msgs_atual": 7,
+      "spend_atual": 38.45
+    },
+    {
+      "gestor": "Igor Teixeira",
+      "clinica": "Colombo R$6,.",
+      "tag": "#411",
+      "cpl_ant": 6.63,
+      "cpl_atual": 9.35,
+      "var_abs": 2.72,
+      "var_pct": 41.0,
+      "msgs_atual": 5,
+      "spend_atual": 46.75
+    },
+    {
+      "gestor": "Milena",
+      "clinica": "CP ITAJAI 2 1,9K",
+      "tag": "#302",
+      "cpl_ant": 4.08,
+      "cpl_atual": 6.76,
+      "var_abs": 2.68,
+      "var_pct": 65.7,
+      "msgs_atual": 6,
+      "spend_atual": 40.55
+    },
+    {
+      "gestor": "Victor",
+      "clinica": "ABO [BRASILIA] R$2.orto oferta completa",
+      "tag": "#503",
+      "cpl_ant": 6.11,
+      "cpl_atual": 8.68,
+      "var_abs": 2.56,
+      "var_pct": 41.9,
+      "msgs_atual": 8,
+      "spend_atual": 69.41
+    },
+    {
+      "gestor": "Victor",
+      "clinica": "ORTO [ITAUNA] ofert comp.",
+      "tag": "#517",
+      "cpl_ant": 6.93,
+      "cpl_atual": 9.45,
+      "var_abs": 2.52,
+      "var_pct": 36.4,
+      "msgs_atual": 5,
+      "spend_atual": 47.24
     },
     {
       "gestor": "Thiago Braga",
-      "clinica": "Sorocaba SP",
-      "tag": "#263",
-      "cpl_ant": 2.01,
-      "cpl_atual": 4.72,
-      "var_abs": 2.71,
-      "var_pct": 135.3,
+      "clinica": "São José dos Campos Cônego",
+      "tag": "#287",
+      "cpl_ant": 5.64,
+      "cpl_atual": 7.93,
+      "var_abs": 2.29,
+      "var_pct": 40.6,
+      "msgs_atual": 9,
+      "spend_atual": 71.34
+    },
+    {
+      "gestor": "Milena",
+      "clinica": "CP SORRISO ORTO 3.,",
+      "tag": "#306",
+      "cpl_ant": 6.72,
+      "cpl_atual": 9.0,
+      "var_abs": 2.28,
+      "var_pct": 33.9,
       "msgs_atual": 7,
-      "spend_atual": 33.05
+      "spend_atual": 62.98
+    },
+    {
+      "gestor": "Bueno",
+      "clinica": "PORTO ALEGRE R$ 1. [venc ] [poa ]",
+      "tag": "#122",
+      "cpl_ant": 2.46,
+      "cpl_atual": 4.62,
+      "var_abs": 2.15,
+      "var_pct": 87.4,
+      "msgs_atual": 5,
+      "spend_atual": 23.09
+    },
+    {
+      "gestor": "Milena",
+      "clinica": "CP PERUS ORTO 1K",
+      "tag": "#323",
+      "cpl_ant": 3.08,
+      "cpl_atual": 5.08,
+      "var_abs": 2.0,
+      "var_pct": 64.7,
+      "msgs_atual": 6,
+      "spend_atual": 30.48
+    },
+    {
+      "gestor": "Thiago Braga",
+      "clinica": "Linhares",
+      "tag": "#230",
+      "cpl_ant": 4.82,
+      "cpl_atual": 6.56,
+      "var_abs": 1.74,
+      "var_pct": 36.0,
+      "msgs_atual": 5,
+      "spend_atual": 32.81
+    },
+    {
+      "gestor": "Igor Teixeira",
+      "clinica": "FLORIPA CENTRO",
+      "tag": "#474",
+      "cpl_ant": 2.37,
+      "cpl_atual": 4.11,
+      "var_abs": 1.74,
+      "var_pct": 73.3,
+      "msgs_atual": 6,
+      "spend_atual": 24.65
     },
     {
       "gestor": "Milena",
       "clinica": "CP PIMENTA BUENO 1.,",
       "tag": "#403",
-      "cpl_ant": 2.86,
-      "cpl_atual": 5.49,
-      "var_abs": 2.63,
-      "var_pct": 91.9,
-      "msgs_atual": 5,
-      "spend_atual": 27.44
-    },
-    {
-      "gestor": "Victor",
-      "clinica": "RONDON PA R$1.%inst+clar",
-      "tag": "#593",
-      "cpl_ant": 2.25,
-      "cpl_atual": 4.28,
-      "var_abs": 2.03,
-      "var_pct": 90.2,
-      "msgs_atual": 7,
-      "spend_atual": 29.96
-    },
-    {
-      "gestor": "Mota",
-      "clinica": "AF Belo horizonte $",
-      "tag": "#722",
-      "cpl_ant": 3.66,
-      "cpl_atual": 5.62,
-      "var_abs": 1.96,
-      "var_pct": 53.7,
-      "msgs_atual": 5,
-      "spend_atual": 28.09
-    },
-    {
-      "gestor": "Mota",
-      "clinica": "Soure PA R$",
-      "tag": "#643",
-      "cpl_ant": 4.3,
-      "cpl_atual": 6.04,
-      "var_abs": 1.74,
-      "var_pct": 40.5,
-      "msgs_atual": 7,
-      "spend_atual": 42.31
-    },
-    {
-      "gestor": "Mota",
-      "clinica": "Jose de Freitas R$",
-      "tag": "#709",
-      "cpl_ant": 1.79,
-      "cpl_atual": 3.47,
-      "var_abs": 1.67,
-      "var_pct": 93.3,
-      "msgs_atual": 5,
-      "spend_atual": 17.33
-    },
-    {
-      "gestor": "Igor Teixeira",
-      "clinica": "[ FORTALEZA] R$",
-      "tag": "#481",
-      "cpl_ant": 3.98,
-      "cpl_atual": 5.45,
-      "var_abs": 1.47,
-      "var_pct": 36.9,
+      "cpl_ant": 3.19,
+      "cpl_atual": 4.88,
+      "var_abs": 1.69,
+      "var_pct": 52.9,
       "msgs_atual": 6,
-      "spend_atual": 32.67
+      "spend_atual": 29.27
     },
     {
       "gestor": "Thiago Braga",
-      "clinica": "Itumbiara ,",
-      "tag": "#225",
-      "cpl_ant": 3.27,
-      "cpl_atual": 4.36,
-      "var_abs": 1.09,
-      "var_pct": 33.3,
-      "msgs_atual": 5,
-      "spend_atual": 21.82
+      "clinica": "Luis Eduardo Magalhães BA",
+      "tag": "#231",
+      "cpl_ant": 3.2,
+      "cpl_atual": 4.49,
+      "var_abs": 1.3,
+      "var_pct": 40.5,
+      "msgs_atual": 10,
+      "spend_atual": 44.93
     },
     {
-      "gestor": "Milena",
-      "clinica": "CP LORENA CLÍNICO ,TESTE 7 DIAS",
-      "tag": "#406",
-      "cpl_ant": 1.48,
-      "cpl_atual": 2.56,
-      "var_abs": 1.08,
-      "var_pct": 73.3,
-      "msgs_atual": 7,
-      "spend_atual": 17.95
+      "gestor": "Igor Teixeira",
+      "clinica": "CATANDUVA R$.",
+      "tag": "#427",
+      "cpl_ant": 3.02,
+      "cpl_atual": 4.32,
+      "var_abs": 1.29,
+      "var_pct": 42.8,
+      "msgs_atual": 5,
+      "spend_atual": 21.58
+    },
+    {
+      "gestor": "Igor Teixeira",
+      "clinica": "Floripa Deodoro R$1,.",
+      "tag": "#415",
+      "cpl_ant": 3.14,
+      "cpl_atual": 4.37,
+      "var_abs": 1.23,
+      "var_pct": 39.4,
+      "msgs_atual": 8,
+      "spend_atual": 34.96
     }
   ]
 }
