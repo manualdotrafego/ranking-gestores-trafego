@@ -838,9 +838,13 @@ function computeGestor5dCpl(g) {
   return { cpl: msgs > 0 ? spend / msgs : 0, spend, msgs, days: last5 };
 }
 
+// CPL médio oculto por enquanto (pedido de 09/12/2026). Para voltar a exibir, troque para true.
+const MOSTRAR_CPL_MEDIO = false;
+
 function renderGestor5dCpl(g) {
   const el = document.getElementById('gestorCpl5d');
   if (!el) return;
+  if (!MOSTRAR_CPL_MEDIO) { el.style.display = 'none'; el.innerHTML = ''; return; }
   const r = computeGestor5dCpl(g);
   if (!r.msgs || !r.days.length) { el.style.display = 'none'; return; }
   const fmtD = s => s ? s.slice(8, 10) + '/' + s.slice(5, 7) : '';
