@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18",
-  "ref_day": "2026-12-17",
+  "generated_at": "2026-12-21",
+  "ref_day": "2026-12-20",
   "baseline_days": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
   ],
   "criteria": {
     "min_pct": 30.0,
@@ -13,106 +13,183 @@
     "min_msg_ref": 5,
     "min_msg_base": 10
   },
-  "count": 9,
+  "count": 16,
   "alerts": [
     {
       "gestor": "Bueno",
-      "clinica": "ARARAQUARA R$ 2.Líquido R$ dia",
-      "tag": "#142",
-      "cpl_ant": 8.49,
-      "cpl_atual": 18.73,
-      "var_abs": 10.24,
-      "var_pct": 120.7,
+      "clinica": "São Carlos R$liquido + de novembro são car",
+      "tag": "#109",
+      "cpl_ant": 9.05,
+      "cpl_atual": 14.72,
+      "var_abs": 5.67,
+      "var_pct": 62.6,
+      "msgs_atual": 10,
+      "spend_atual": 147.22
+    },
+    {
+      "gestor": "Igor Teixeira",
+      "clinica": "Tatuapé R$ 4,R$.",
+      "tag": "#424",
+      "cpl_ant": 5.87,
+      "cpl_atual": 9.51,
+      "var_abs": 3.64,
+      "var_pct": 62.0,
       "msgs_atual": 8,
-      "spend_atual": 149.85
+      "spend_atual": 76.06
     },
     {
       "gestor": "Thiago Braga",
-      "clinica": "Ribeirão Preto CBO",
-      "tag": "#246",
-      "cpl_ant": 6.85,
-      "cpl_atual": 9.8,
-      "var_abs": 2.95,
-      "var_pct": 43.0,
+      "clinica": "Três Lagoas Orto",
+      "tag": "#261",
+      "cpl_ant": 5.82,
+      "cpl_atual": 9.08,
+      "var_abs": 3.26,
+      "var_pct": 55.9,
       "msgs_atual": 5,
-      "spend_atual": 48.98
+      "spend_atual": 45.4
+    },
+    {
+      "gestor": "Thiago Braga",
+      "clinica": "São Miguel Paulista Clínica Odontológica [] ..",
+      "tag": "#616",
+      "cpl_ant": 4.24,
+      "cpl_atual": 7.13,
+      "var_abs": 2.89,
+      "var_pct": 68.2,
+      "msgs_atual": 10,
+      "spend_atual": 71.28
     },
     {
       "gestor": "Igor Teixeira",
-      "clinica": "PARANOA R$2..",
-      "tag": "#418",
-      "cpl_ant": 6.18,
-      "cpl_atual": 9.1,
-      "var_abs": 2.92,
-      "var_pct": 47.2,
+      "clinica": "7 São sebastião R$",
+      "tag": "#421",
+      "cpl_ant": 6.35,
+      "cpl_atual": 8.59,
+      "var_abs": 2.24,
+      "var_pct": 35.3,
+      "msgs_atual": 8,
+      "spend_atual": 68.72
+    },
+    {
+      "gestor": "Thiago Braga",
+      "clinica": "Mogi das cruzes SP",
+      "tag": "#232",
+      "cpl_ant": 4.4,
+      "cpl_atual": 6.48,
+      "var_abs": 2.08,
+      "var_pct": 47.4,
+      "msgs_atual": 10,
+      "spend_atual": 64.78
+    },
+    {
+      "gestor": "Thiago Braga",
+      "clinica": "Via Saúde Serra ES",
+      "tag": "#259",
+      "cpl_ant": 3.72,
+      "cpl_atual": 5.61,
+      "var_abs": 1.9,
+      "var_pct": 51.0,
       "msgs_atual": 7,
-      "spend_atual": 63.71
+      "spend_atual": 39.3
+    },
+    {
+      "gestor": "Thiago Braga",
+      "clinica": "Praia Grande SP",
+      "tag": "#239",
+      "cpl_ant": 3.5,
+      "cpl_atual": 5.38,
+      "var_abs": 1.88,
+      "var_pct": 53.6,
+      "msgs_atual": 5,
+      "spend_atual": 26.88
     },
     {
       "gestor": "Igor Teixeira",
-      "clinica": "SARANDI R$",
-      "tag": "#405",
-      "cpl_ant": 5.52,
-      "cpl_atual": 7.96,
-      "var_abs": 2.44,
-      "var_pct": 44.2,
+      "clinica": "GOIÂNIA R$1,.",
+      "tag": "#417",
+      "cpl_ant": 2.42,
+      "cpl_atual": 4.16,
+      "var_abs": 1.74,
+      "var_pct": 71.7,
       "msgs_atual": 5,
-      "spend_atual": 39.82
+      "spend_atual": 20.79
+    },
+    {
+      "gestor": "Thiago Braga",
+      "clinica": "Votuporanga CBO",
+      "tag": "#270",
+      "cpl_ant": 5.25,
+      "cpl_atual": 6.89,
+      "var_abs": 1.64,
+      "var_pct": 31.2,
+      "msgs_atual": 9,
+      "spend_atual": 62.01
+    },
+    {
+      "gestor": "Igor Teixeira",
+      "clinica": "AGUAS LINDAS .",
+      "tag": "#476",
+      "cpl_ant": 2.48,
+      "cpl_atual": 3.78,
+      "var_abs": 1.31,
+      "var_pct": 52.9,
+      "msgs_atual": 13,
+      "spend_atual": 49.19
+    },
+    {
+      "gestor": "Igor Teixeira",
+      "clinica": "Taubaté 2k",
+      "tag": null,
+      "cpl_ant": 3.26,
+      "cpl_atual": 4.52,
+      "var_abs": 1.26,
+      "var_pct": 38.5,
+      "msgs_atual": 8,
+      "spend_atual": 36.16
+    },
+    {
+      "gestor": "Thiago Braga",
+      "clinica": "Curvelo",
+      "tag": "#219",
+      "cpl_ant": 3.27,
+      "cpl_atual": 4.39,
+      "var_abs": 1.12,
+      "var_pct": 34.3,
+      "msgs_atual": 8,
+      "spend_atual": 35.15
     },
     {
       "gestor": "Bueno",
-      "clinica": "Carazinho R$ 1.",
-      "tag": "#147",
-      "cpl_ant": 2.53,
-      "cpl_atual": 4.91,
-      "var_abs": 2.38,
-      "var_pct": 94.0,
-      "msgs_atual": 9,
-      "spend_atual": 44.16
+      "clinica": "PETROLINA R$ 2.,R$ dia",
+      "tag": "#134",
+      "cpl_ant": 1.71,
+      "cpl_atual": 2.82,
+      "var_abs": 1.11,
+      "var_pct": 64.5,
+      "msgs_atual": 27,
+      "spend_atual": 76.12
     },
     {
-      "gestor": "Milena",
-      "clinica": "CP FORMS ITU 1K",
-      "tag": "#309",
-      "cpl_ant": 4.0,
-      "cpl_atual": 6.36,
-      "var_abs": 2.36,
-      "var_pct": 59.0,
+      "gestor": "Mota",
+      "clinica": "Itaituba $",
+      "tag": "#756",
+      "cpl_ant": 2.16,
+      "cpl_atual": 3.26,
+      "var_abs": 1.1,
+      "var_pct": 51.0,
       "msgs_atual": 5,
-      "spend_atual": 31.82
+      "spend_atual": 16.28
     },
     {
-      "gestor": "Igor Teixeira",
-      "clinica": "Floripa Deodoro R$1,.",
-      "tag": "#415",
-      "cpl_ant": 3.26,
-      "cpl_atual": 5.38,
-      "var_abs": 2.12,
-      "var_pct": 64.9,
-      "msgs_atual": 6,
-      "spend_atual": 32.29
-    },
-    {
-      "gestor": "Milena",
-      "clinica": "CP PERUS ORTO 1K",
-      "tag": "#323",
-      "cpl_ant": 4.44,
-      "cpl_atual": 5.92,
-      "var_abs": 1.48,
-      "var_pct": 33.2,
+      "gestor": "Bueno",
+      "clinica": "TRINDADE [trin]",
+      "tag": "#114",
+      "cpl_ant": 2.69,
+      "cpl_atual": 3.76,
+      "var_abs": 1.07,
+      "var_pct": 39.8,
       "msgs_atual": 5,
-      "spend_atual": 29.59
-    },
-    {
-      "gestor": "Thiago Braga",
-      "clinica": "Itumbiara ,",
-      "tag": "#225",
-      "cpl_ant": 4.36,
-      "cpl_atual": 5.81,
-      "var_abs": 1.45,
-      "var_pct": 33.3,
-      "msgs_atual": 5,
-      "spend_atual": 29.03
+      "spend_atual": 18.82
     }
   ]
 }
