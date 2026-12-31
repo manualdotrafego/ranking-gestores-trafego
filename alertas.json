@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30",
-  "ref_day": "2026-12-29",
+  "generated_at": "2026-12-31",
+  "ref_day": "2026-12-30",
   "baseline_days": [
-    "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "criteria": {
     "min_pct": 30.0,
@@ -13,150 +13,73 @@
     "min_msg_ref": 5,
     "min_msg_base": 10
   },
-  "count": 13,
+  "count": 6,
   "alerts": [
     {
       "gestor": "Igor Teixeira",
-      "clinica": "PAIÇANDU IMPLANTE R$",
-      "tag": "#480",
-      "cpl_ant": 8.91,
-      "cpl_atual": 15.71,
-      "var_abs": 6.8,
-      "var_pct": 76.3,
-      "msgs_atual": 8,
-      "spend_atual": 125.72
+      "clinica": "Tatuapé R$ 4,R$.",
+      "tag": "#424",
+      "cpl_ant": 9.77,
+      "cpl_atual": 13.13,
+      "var_abs": 3.36,
+      "var_pct": 34.4,
+      "msgs_atual": 5,
+      "spend_atual": 65.64
     },
     {
       "gestor": "Thiago Braga",
-      "clinica": "Gualtieri Baixo Guandu ES",
-      "tag": "#704",
-      "cpl_ant": 3.36,
-      "cpl_atual": 8.21,
-      "var_abs": 4.85,
-      "var_pct": 144.6,
+      "clinica": "Praia Grande SP",
+      "tag": "#239",
+      "cpl_ant": 3.62,
+      "cpl_atual": 5.95,
+      "var_abs": 2.33,
+      "var_pct": 64.2,
       "msgs_atual": 5,
-      "spend_atual": 41.06
-    },
-    {
-      "gestor": "Mota",
-      "clinica": "Santarém R$",
-      "tag": "#730",
-      "cpl_ant": 3.93,
-      "cpl_atual": 8.17,
-      "var_abs": 4.24,
-      "var_pct": 108.0,
-      "msgs_atual": 5,
-      "spend_atual": 40.83
-    },
-    {
-      "gestor": "Bueno",
-      "clinica": "São Carlos R$liquido + de novembro são car",
-      "tag": "#109",
-      "cpl_ant": 7.47,
-      "cpl_atual": 10.73,
-      "var_abs": 3.26,
-      "var_pct": 43.6,
-      "msgs_atual": 7,
-      "spend_atual": 75.09
-    },
-    {
-      "gestor": "Igor Teixeira",
-      "clinica": "TUPÃ R$.",
-      "tag": "#436",
-      "cpl_ant": 5.84,
-      "cpl_atual": 8.85,
-      "var_abs": 3.02,
-      "var_pct": 51.7,
-      "msgs_atual": 5,
-      "spend_atual": 44.27
-    },
-    {
-      "gestor": "Thiago Braga",
-      "clinica": "Ribeirão Preto CBO",
-      "tag": "#246",
-      "cpl_ant": 7.26,
-      "cpl_atual": 10.05,
-      "var_abs": 2.8,
-      "var_pct": 38.6,
-      "msgs_atual": 7,
-      "spend_atual": 70.38
+      "spend_atual": 29.74
     },
     {
       "gestor": "Milena",
-      "clinica": "CP MARINGÁ 2,5K",
-      "tag": "#304",
-      "cpl_ant": 3.93,
-      "cpl_atual": 6.71,
-      "var_abs": 2.78,
-      "var_pct": 70.8,
-      "msgs_atual": 8,
-      "spend_atual": 53.64
+      "clinica": "CP BARREIRAS CLÍNICO 1K",
+      "tag": "#345",
+      "cpl_ant": 3.68,
+      "cpl_atual": 5.14,
+      "var_abs": 1.47,
+      "var_pct": 40.0,
+      "msgs_atual": 5,
+      "spend_atual": 25.72
     },
     {
-      "gestor": "Igor Teixeira",
-      "clinica": "ALAGOINHAS .",
-      "tag": "#470",
-      "cpl_ant": 3.63,
-      "cpl_atual": 6.2,
-      "var_abs": 2.57,
-      "var_pct": 70.7,
+      "gestor": "Thiago Braga",
+      "clinica": "OD Porto Alegre",
+      "tag": "#726",
+      "cpl_ant": 2.93,
+      "cpl_atual": 4.14,
+      "var_abs": 1.21,
+      "var_pct": 41.3,
       "msgs_atual": 6,
-      "spend_atual": 37.17
+      "spend_atual": 24.84
     },
     {
       "gestor": "Milena",
-      "clinica": "CP CONCEIÇÃO DE MACABU 1.,",
-      "tag": "#393",
-      "cpl_ant": 4.14,
-      "cpl_atual": 6.45,
-      "var_abs": 2.31,
-      "var_pct": 55.9,
-      "msgs_atual": 5,
-      "spend_atual": 32.26
+      "clinica": "CP CURITIBA IMPLANTE K",
+      "tag": "#363",
+      "cpl_ant": 1.8,
+      "cpl_atual": 3.0,
+      "var_abs": 1.2,
+      "var_pct": 66.5,
+      "msgs_atual": 11,
+      "spend_atual": 32.98
     },
     {
       "gestor": "Victor",
-      "clinica": "ABO [OURICURI] R$ORTO inst+limp+clar",
-      "tag": "#583",
-      "cpl_ant": 6.5,
-      "cpl_atual": 8.5,
-      "var_abs": 2.0,
-      "var_pct": 30.7,
-      "msgs_atual": 7,
-      "spend_atual": 59.48
-    },
-    {
-      "gestor": "Mota",
-      "clinica": "Odonto Leader Volta Redonda R$ 1...",
-      "tag": "#634",
-      "cpl_ant": 2.74,
-      "cpl_atual": 4.7,
-      "var_abs": 1.96,
-      "var_pct": 71.6,
-      "msgs_atual": 5,
-      "spend_atual": 23.49
-    },
-    {
-      "gestor": "Mota",
-      "clinica": "Luziania R$1...",
-      "tag": "#625",
-      "cpl_ant": 4.58,
-      "cpl_atual": 6.28,
-      "var_abs": 1.7,
-      "var_pct": 37.2,
+      "clinica": "ITAITUBA INST+DOC+CLAR R$1.",
+      "tag": "#574",
+      "cpl_ant": 2.32,
+      "cpl_atual": 3.37,
+      "var_abs": 1.05,
+      "var_pct": 45.5,
       "msgs_atual": 6,
-      "spend_atual": 37.68
-    },
-    {
-      "gestor": "Milena",
-      "clinica": "CP PERUS ORTO 1K",
-      "tag": "#323",
-      "cpl_ant": 3.03,
-      "cpl_atual": 4.36,
-      "var_abs": 1.33,
-      "var_pct": 44.0,
-      "msgs_atual": 7,
-      "spend_atual": 30.53
+      "spend_atual": 20.22
     }
   ]
 }
