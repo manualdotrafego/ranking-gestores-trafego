@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31",
-  "ref_day": "2026-12-30",
+  "generated_at": "2027-01-01",
+  "ref_day": "2026-12-31",
   "baseline_days": [
-    "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "criteria": {
     "min_pct": 30.0,
@@ -13,73 +13,106 @@
     "min_msg_ref": 5,
     "min_msg_base": 10
   },
-  "count": 6,
+  "count": 9,
   "alerts": [
     {
       "gestor": "Igor Teixeira",
       "clinica": "Tatuapé R$ 4,R$.",
       "tag": "#424",
-      "cpl_ant": 9.77,
-      "cpl_atual": 13.13,
-      "var_abs": 3.36,
-      "var_pct": 34.4,
-      "msgs_atual": 5,
-      "spend_atual": 65.64
+      "cpl_ant": 9.44,
+      "cpl_atual": 15.02,
+      "var_abs": 5.59,
+      "var_pct": 59.2,
+      "msgs_atual": 10,
+      "spend_atual": 150.24
     },
     {
-      "gestor": "Thiago Braga",
-      "clinica": "Praia Grande SP",
-      "tag": "#239",
-      "cpl_ant": 3.62,
-      "cpl_atual": 5.95,
-      "var_abs": 2.33,
-      "var_pct": 64.2,
-      "msgs_atual": 5,
-      "spend_atual": 29.74
-    },
-    {
-      "gestor": "Milena",
-      "clinica": "CP BARREIRAS CLÍNICO 1K",
-      "tag": "#345",
-      "cpl_ant": 3.68,
-      "cpl_atual": 5.14,
-      "var_abs": 1.47,
-      "var_pct": 40.0,
-      "msgs_atual": 5,
-      "spend_atual": 25.72
-    },
-    {
-      "gestor": "Thiago Braga",
-      "clinica": "OD Porto Alegre",
-      "tag": "#726",
-      "cpl_ant": 2.93,
-      "cpl_atual": 4.14,
-      "var_abs": 1.21,
-      "var_pct": 41.3,
+      "gestor": "Igor Teixeira",
+      "clinica": "TUCURUVI R$",
+      "tag": "#432",
+      "cpl_ant": 2.25,
+      "cpl_atual": 7.38,
+      "var_abs": 5.13,
+      "var_pct": 227.8,
       "msgs_atual": 6,
-      "spend_atual": 24.84
+      "spend_atual": 44.25
+    },
+    {
+      "gestor": "Thiago Braga",
+      "clinica": "Vespasiano Pág Nova",
+      "tag": "#267",
+      "cpl_ant": 6.44,
+      "cpl_atual": 9.59,
+      "var_abs": 3.15,
+      "var_pct": 49.0,
+      "msgs_atual": 5,
+      "spend_atual": 47.95
+    },
+    {
+      "gestor": "Igor Teixeira",
+      "clinica": "Osasco 2k .",
+      "tag": "#435",
+      "cpl_ant": 4.85,
+      "cpl_atual": 7.99,
+      "var_abs": 3.14,
+      "var_pct": 64.8,
+      "msgs_atual": 7,
+      "spend_atual": 55.96
     },
     {
       "gestor": "Milena",
-      "clinica": "CP CURITIBA IMPLANTE K",
-      "tag": "#363",
-      "cpl_ant": 1.8,
-      "cpl_atual": 3.0,
-      "var_abs": 1.2,
-      "var_pct": 66.5,
-      "msgs_atual": 11,
-      "spend_atual": 32.98
+      "clinica": "CP GUARULHOS",
+      "tag": "#313",
+      "cpl_ant": 2.79,
+      "cpl_atual": 4.86,
+      "var_abs": 2.07,
+      "var_pct": 74.2,
+      "msgs_atual": 9,
+      "spend_atual": 43.74
+    },
+    {
+      "gestor": "Igor Teixeira",
+      "clinica": "Taubaté 2k",
+      "tag": null,
+      "cpl_ant": 4.34,
+      "cpl_atual": 5.99,
+      "var_abs": 1.64,
+      "var_pct": 37.8,
+      "msgs_atual": 5,
+      "spend_atual": 29.93
+    },
+    {
+      "gestor": "Bueno",
+      "clinica": "JUAZEIRO R$ 3.R$ dia",
+      "tag": "#133",
+      "cpl_ant": 3.13,
+      "cpl_atual": 4.73,
+      "var_abs": 1.6,
+      "var_pct": 51.3,
+      "msgs_atual": 16,
+      "spend_atual": 75.7
+    },
+    {
+      "gestor": "Milena",
+      "clinica": "CP ORTHO MAIS MOC 2,5K",
+      "tag": "#312",
+      "cpl_ant": 4.13,
+      "cpl_atual": 5.4,
+      "var_abs": 1.27,
+      "var_pct": 30.6,
+      "msgs_atual": 6,
+      "spend_atual": 32.4
     },
     {
       "gestor": "Victor",
-      "clinica": "ITAITUBA INST+DOC+CLAR R$1.",
-      "tag": "#574",
-      "cpl_ant": 2.32,
-      "cpl_atual": 3.37,
-      "var_abs": 1.05,
-      "var_pct": 45.5,
+      "clinica": "SANTO AMARO TESTE CAMPANHA 1 1 5",
+      "tag": "#515",
+      "cpl_ant": 2.03,
+      "cpl_atual": 3.17,
+      "var_abs": 1.14,
+      "var_pct": 55.8,
       "msgs_atual": 6,
-      "spend_atual": 20.22
+      "spend_atual": 19.02
     }
   ]
 }
